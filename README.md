@@ -65,12 +65,12 @@ running Secret Service (gnome-keyring, which Omarchy starts by default) and
 `socat` for the background helper (optional; present on Omarchy).
 
 ```bash
-git clone https://github.com/dovijoel/omarchy-keeper ~/.config/omarchy/plugins/dovijoel.keeper
+git clone https://github.com/debuggingmadejoyful/omarchy-keeper ~/.config/omarchy/plugins/dovijoel.keeper
 ~/.config/omarchy/plugins/dovijoel.keeper/install.sh
 omarchy-keeper-login
 ```
 
-Or, once listed on the marketplace: `omarchy plugin add https://github.com/dovijoel/omarchy-keeper.git --enable`,
+Or, once listed on the marketplace: `omarchy plugin add https://github.com/debuggingmadejoyful/omarchy-keeper.git --enable`,
 then run `install.sh` from `~/.config/omarchy/plugins/dovijoel.keeper/` to link
 the scripts, add the menu rows and the keybinding (plugins cannot do that for
 you — see "How it fits into Omarchy" below).

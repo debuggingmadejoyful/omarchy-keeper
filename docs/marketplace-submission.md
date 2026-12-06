@@ -4,7 +4,7 @@ File at: https://github.com/omacom/omarchy-plugin-marketplace/issues/new?templat
 
 **Title:** `[Plugin]: Keeper — password picker for the Keeper vault`
 
-**Repository URL:** https://github.com/dovijoel/omarchy-keeper
+**Repository URL:** https://github.com/debuggingmadejoyful/omarchy-keeper
 
 **Category:** Productivity
 
